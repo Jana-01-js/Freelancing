@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-variant": "#e4e2e1", "on-background": "#1b1c1c", "on-surface-variant": "#45464f", "on-primary-container": "#808cbf", "on-tertiary-container": "#503d00", "surface-container": "#f0eded", "on-primary": "#ffffff", "primary-fixed": "#dce1ff", "tertiary-container": "#cca83c", "surface-container-low": "#f6f3f2", "surface-bright": "#fcf9f8", "secondary-fixed": "#dde1ff", "surface-container-lowest": "#ffffff", "secondary-container": "#bcc6fe", "surface-container-highest": "#e4e2e1", "on-tertiary-fixed-variant": "#584400", "primary": "#000e3c", "surface-tint": "#505c8c", "surface": "#fcf9f8", "on-primary-fixed": "#091845", "on-tertiary-fixed": "#241a00", "inverse-on-surface": "#f3f0ef", "error-container": "#ffdad6", "inverse-primary": "#b8c4fb", "on-error-container": "#93000a", "tertiary-fixed": "#ffe08e", "primary-container": "#172451", "on-tertiary": "#ffffff", "surface-dim": "#dcd9d9", "outline": "#767680", "on-secondary": "#ffffff", "secondary-fixed-dim": "#b9c4fb", "secondary": "#515c8d", "error": "#ba1a1a", "on-surface": "#1b1c1c", "outline-variant": "#c6c5d0", "inverse-surface": "#303030", "on-secondary-fixed": "#0b1745", "on-secondary-fixed-variant": "#394473", "tertiary": "#755b00", "primary-fixed-dim": "#b8c4fb", "on-secondary-container": "#475282", "tertiary-fixed-dim": "#e9c254", "on-primary-fixed-variant": "#384473", "on-error": "#ffffff", "surface-container-high": "#eae7e7", "background": "#fcf9f8" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter-mobile": "1rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "margin": "2.5rem", "margin-mobile": "1rem", "space-md": "1rem", "space-xs": "0.25rem", "gutter": "1.5rem" }, fontFamily: { "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "label-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "display-mobile": ["Plus Jakarta Sans"], "body-md": ["Inter"], "label-md": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "display": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"] }, fontSize: { "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }], "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "display-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }], "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "display": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-gutter-mobile flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-sm"><img alt="NexusFlow AI Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDJj7NneYauFS61oV8Pjvz2-t3aAmbdgRZaSQWPbd5Kq6OpIPkti3KtxnzJ2I-Y-Oi11Qi8M42US6BMW0NW6_727pNBBbj60yg_4ELbSf5e4Fa5fQ5rRoeOH3Z04LoWkHq_xhW-UkoulrLcdLnp3YBMxD6mLuzGjpwE5Pi0qUBoJlicqRFh_89P5nPejRmXb96OBfdMcj3nhomvWfrUyDxW_5bUpfLTsSGuITcnjz4"/><div class="flex flex-col"><div class="flex items-center gap-1"><span class="font-headline-sm text-title-md text-primary-container tracking-tight">NexusFlow</span><span class="px-1.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[10px] leading-none uppercase">AI</span></div><span class="font-label-sm text-[10px] text-tertiary flex items-center gap-0.5 leading-none"><span class="material-symbols-outlined text-[12px]">location_on</span>Coimbatore, TN</span></div></div><div class="flex items-center gap-space-xs"><a class="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-full bg-surface-container-high text-primary hover:bg-tertiary-fixed transition-colors" href="https://wa.me/918122599306" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">chat</span></a><button class="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Hero Announcement & Location Badge -->
+<section class="px-gutter-mobile pt-space-md pb-space-xs">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container shadow-sm">
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-sm text-label-sm">Coimbatore, Tamil Nadu, India • Certified AI Freelancing Studio</span>
+</div>
+</section>
+<!-- Hero Main Copy & Actions -->
+<section class="px-gutter-mobile pb-space-lg flex flex-col gap-space-sm">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight uppercase">
+      We turn your business ideas into <span class="text-tertiary">digital growth.</span>
+</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+      From intelligent CRM systems and professional websites to AI-powered advertisements, business intelligence and voice agents — we build digital solutions that move your business forward.
+    </p>
+<!-- CTAs Stack -->
+<div class="flex flex-col gap-2.5 pt-space-xs">
+<div class="flex gap-2">
+<a class="flex-1 min-h-[48px] px-4 rounded-xl bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-2 shadow-md active:scale-98 transition-transform" href="#services-list">
+<span>Explore Services</span>
+<span class="material-symbols-outlined text-[18px]">south</span>
+</a>
+<a class="min-h-[48px] px-4 rounded-xl bg-tertiary-container text-on-tertiary-container font-label-md text-label-md flex items-center justify-center gap-1.5 shadow-md active:scale-98 transition-transform" href="https://wa.me/918122599306?text=Hi%20NexusFlow%20AI%20Team%2C%20I%20want%20to%20start%20a%20new%20project%20with%20you!" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+<span>Start Project</span>
+</a>
+</div>
+<a class="w-full min-h-[44px] px-4 rounded-xl bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-2 shadow-sm hover:bg-surface-variant active:scale-98 transition-all" href="https://wa.me/918122599306?text=Hello%20NexusFlow%2C%20I%20have%20an%20urgent%20inquiry%20regarding%20custom%20AI%20and%20web%20services." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px] text-tertiary">forum</span>
+<span>Instant WhatsApp Consultation (+91 81225 99306)</span>
+</a>
+</div>
+<!-- Agency Identity Card -->
+<div class="p-3 rounded-xl bg-surface-container-low flex flex-col gap-1.5 shadow-sm mt-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Direct Studio Channel</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-bold">Available Now</span>
+</div>
+<div class="flex flex-col font-body-sm text-body-sm text-on-surface-variant">
+<span>Official: <strong class="text-on-surface font-semibold">ljlogeshjana@gmail.com</strong></span>
+<span>Registered Studio: <strong class="text-on-surface font-semibold">+91 81225 99306</strong></span>
+</div>
+</div>
+</section>
+<!-- Interactive Solution Visual Showcase Preview -->
+<section class="px-gutter-mobile pb-space-xl">
+<div class="rounded-2xl bg-primary-container text-on-primary p-space-md shadow-xl flex flex-col gap-space-md overflow-hidden relative">
+<div class="flex items-center justify-between z-10">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-tertiary-fixed uppercase">NexusFlow Engine</span>
+<span class="font-headline-sm text-headline-sm text-on-primary">Live Output Simulation</span>
+</div>
+<div class="px-2.5 py-1 rounded-full bg-tertiary-container/30 text-tertiary-fixed text-label-sm font-label-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed"></span>
+<span>4 Engines</span>
+</div>
+</div>
+<!-- Segment Selector Buttons -->
+<div class="grid grid-cols-4 gap-1.5 bg-primary/60 p-1 rounded-xl z-10" id="showcase-tabs">
+<button class="py-2 px-1 rounded-lg text-center font-label-sm text-label-sm bg-tertiary-container text-on-tertiary transition-all" id="tab-crm" onclick="switchHeroShowcase('crm')">CRM</button>
+<button class="py-2 px-1 rounded-lg text-center font-label-sm text-label-sm text-on-primary/70 hover:text-on-primary transition-all" id="tab-web" onclick="switchHeroShowcase('web')">Web</button>
+<button class="py-2 px-1 rounded-lg text-center font-label-sm text-label-sm text-on-primary/70 hover:text-on-primary transition-all" id="tab-ads" onclick="switchHeroShowcase('ads')">AI Reel</button>
+<button class="py-2 px-1 rounded-lg text-center font-label-sm text-label-sm text-on-primary/70 hover:text-on-primary transition-all" id="tab-voice" onclick="switchHeroShowcase('voice')">Voice AI</button>
+</div>
+<!-- Tab Content 1: CRM Preview -->
+<div class="flex flex-col gap-3 z-10" id="content-crm">
+<div class="rounded-xl bg-primary/80 p-3 shadow-md flex flex-col gap-2">
+<div class="flex justify-between items-center text-on-primary">
+<span class="font-label-sm text-label-sm text-secondary-fixed">Sales Pipeline (Live Deals)</span>
+<span class="font-label-sm text-label-sm text-tertiary-fixed font-bold">₹14,80,000 Volume</span>
+</div>
+<!-- Miniature Sparkline & Pipeline Bars -->
+<div class="space-y-1.5 pt-1">
+<div>
+<div class="flex justify-between font-label-sm text-label-sm text-on-primary/80 mb-0.5">
+<span>Enterprise Inbound</span>
+<span>84% Qualified</span>
+</div>
+<div class="h-2 w-full bg-primary rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-fixed rounded-full" style="width: 84%;"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between font-label-sm text-label-sm text-on-primary/80 mb-0.5">
+<span>AI Automated Follow-up</span>
+<span>96% Response</span>
+</div>
+<div class="h-2 w-full bg-primary rounded-full overflow-hidden">
+<div class="h-full bg-secondary-fixed rounded-full" style="width: 96%;"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-primary/80 px-1">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-tertiary-fixed">insights</span> Real-Time Analytics</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-tertiary-fixed">lock</span> Escrow Ready</span>
+</div>
+</div>
+<!-- Tab Content 2: Web Engine Preview -->
+<div class="hidden flex-col gap-3 z-10" id="content-web">
+<div class="rounded-xl overflow-hidden shadow-md bg-primary/90">
+<img class="w-full h-36 object-cover" data-alt="High-end responsive enterprise web application dashboard showing clean modern user interface with dark navy and gold accents, analytics metrics, and crisp typography on mobile screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDne0N6sZ3AegMiNrWbLCujgwZf4paBT2H75omrJRi_LliabsvtNt0w_2SOd_c7Lp-5XDaAblUGHErFCGRKYQmrun8OfLFkEfV9Gqq83BmeeiMKeEuhGPV0ydCJonQacWFcjHxhhTF_NDo-mIQGJOBC3N04HmX3w-u4eFviKxs4gGPesU3oZD3eaDlX5MwYZtovV0azzjOEDR1Ge_6oAn33nv0lwiA3NXjZ1MAjHDU"/>
+<div class="p-2.5 flex justify-between items-center text-on-primary">
+<span class="font-label-md text-label-md">Next-Gen Speed Optimized (99/100 Core Web Vitals)</span>
+<span class="material-symbols-outlined text-tertiary-fixed text-[18px]">speed</span>
+</div>
+</div>
+</div>
+<!-- Tab Content 3: AI Ads Preview -->
+<div class="hidden flex-col gap-3 z-10" id="content-ads">
+<div class="relative rounded-xl overflow-hidden shadow-md">
+<img class="w-full h-36 object-cover" data-alt="Cinematic production still of an AI generated luxury brand advertisement commercial showing sleek futuristic cosmetics product with dramatic studio lighting and golden atmospheric glow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7b2jxuo-5qYv-_4_64jkcvwEuGNzOu3GawRja3Rt5DoCZJ_1EDtVoll_3ZUAtJc8PEdTHJMFBnZFPbVqktNDQzyw6hB1K1_N_2C7t_wAxeqWfZFKKTSFsZdV4toxy0r7kHB3v4_fiKaYkIIC-2RGFHlwIh9SLLPBkMG6Vj0cLH7BGSqs4adT-2-IxC1VpD-tFsXj7KXCilEFd75bk_G9Am3auEYGMXXjtXWXjsMI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent flex items-end p-3">
+<div class="flex items-center gap-2">
+<span class="p-2 rounded-full bg-tertiary-container text-on-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</span>
+<span class="font-label-md text-label-md text-on-primary">Cinematic Ad Prompt Synthesizer</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Tab Content 4: Voice AI Preview -->
+<div class="hidden flex-col gap-3 z-10" id="content-voice">
+<div class="rounded-xl bg-primary/80 p-4 shadow-md flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-fixed text-[24px]">call</span>
+<span class="font-label-md text-label-md text-on-primary">Nexus Voice Bot (Tamil + English)</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-label-sm font-label-sm">Active 24/7</span>
+</div>
+<!-- Animated Voice Waveform Mockup -->
+<div class="flex items-center justify-center gap-1.5 h-12 py-2">
+<span class="w-1.5 h-6 bg-tertiary-fixed rounded-full animate-bounce"></span>
+<span class="w-1.5 h-10 bg-secondary-fixed rounded-full animate-pulse"></span>
+<span class="w-1.5 h-4 bg-tertiary-fixed rounded-full"></span>
+<span class="w-1.5 h-8 bg-tertiary-container rounded-full animate-bounce" style="animation-delay: 0.15s"></span>
+<span class="w-1.5 h-12 bg-tertiary-fixed rounded-full animate-pulse"></span>
+<span class="w-1.5 h-5 bg-secondary-fixed rounded-full"></span>
+<span class="w-1.5 h-9 bg-tertiary-fixed rounded-full animate-bounce" style="animation-delay: 0.3s"></span>
+</div>
+<span class="text-center font-body-sm text-body-sm text-on-primary/70">"Automating 2,400+ inquiries per day with zero latency"</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 8 Core Freelancing Services Section -->
+<section class="px-gutter-mobile pb-space-xl flex flex-col gap-space-md" id="services-list">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-sm bg-tertiary"></span>
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">Elite Services Suite</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary">Everything your brand needs to scale.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Bespoke deliverables crafted by senior engineers and AI strategists based in Coimbatore.</p>
+</div>
+<div class="grid grid-cols-1 gap-space-md">
+<!-- 1. Building CRM Systems -->
+<article class="p-space-md rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm hover:shadow-lg transition-shadow">
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">hub</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">High Demand</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-primary">1. Intelligent CRM Systems</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Custom pipelines, multi-tier lead tracking, revenue analytics, automated WhatsApp notifications, and team permissions tailored to your workflow.
+          </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Lead Scoring</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Revenue Forecast</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">API Integrations</span>
+</div>
+<a class="mt-2 min-h-[44px] rounded-lg bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-tertiary-fixed transition-colors" href="https://wa.me/918122599306?text=Hi%20NexusFlow%2C%20I%20am%20interested%20in%20building%20a%20Custom%20CRM%20System." rel="noopener noreferrer" target="_blank">
+<span>Inquire CRM Setup</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</article>
+<!-- 2. Website Development -->
+<article class="p-space-md rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm hover:shadow-lg transition-shadow">
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center text-on-secondary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">web</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Core Engineering</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-primary">2. Fast Modern Website Dev</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Ultra-fast corporate portals, Shopify/WooCommerce e-commerce, product landing pages, and interactive web apps with unmatched SEO scores.
+          </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Next.js</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Tailwind CSS</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Mobile Responsive</span>
+</div>
+<a class="mt-2 min-h-[44px] rounded-lg bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-tertiary-fixed transition-colors" href="https://wa.me/918122599306?text=Hi%20NexusFlow%2C%20I%20need%20a%20high-performance%20Website%20developed." rel="noopener noreferrer" target="_blank">
+<span>Order Website Development</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</article>
+<!-- 3. Market Research & Competitor Insights -->
+<article class="p-space-md rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm hover:shadow-lg transition-shadow">
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-xl bg-tertiary-container flex items-center justify-center text-on-tertiary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">manage_search</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">Intelligence</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-primary">3. Market & Competitor Research</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Data-backed SWOT analysis, competitor pricing matrices, market saturation studies, and verifiable market sources to validate new ventures.
+          </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Competitor Pricing</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">TAM & SAM Sizing</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Verifiable Reports</span>
+</div>
+<a class="mt-2 min-h-[44px] rounded-lg bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-tertiary-fixed transition-colors" href="https://wa.me/918122599306?text=Hi%20NexusFlow%2C%20I%20want%20a%20detailed%20Market%20Research%20and%20Competitor%20analysis." rel="noopener noreferrer" target="_blank">
+<span>Request Market Audit</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</article>
+<!-- 4. Business Analysis & Growth Insights -->
+<article class="p-space-md rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm hover:shadow-lg transition-shadow">
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">analytics</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">Strategy</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-primary">4. Business Analysis & Growth</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Pinpoint operational bottlenecks, discover revenue leakages, develop live KPI dashboards, and receive investor-ready presentation decks.
+          </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Operational KPIs</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Board-Ready PPT</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Margin Expansion</span>
+</div>
+<a class="mt-2 min-h-[44px] rounded-lg bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-tertiary-fixed transition-colors" href="https://wa.me/918122599306?text=Hi%20NexusFlow%2C%20I%20need%20Business%20Analysis%20and%20Growth%20Dashboards." rel="noopener noreferrer" target="_blank">
+<span>Get Growth Consultation</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</article>
+<!-- 5. AI Ad Creation & Content Production -->
+<article class="p-space-md rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm hover:shadow-lg transition-shadow">
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-xl bg-tertiary flex items-center justify-center text-on-tertiary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">movie</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">Viral Creative</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-primary">5. AI Commercials & Content Ads</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            UGC-style viral hooks, cinematic hyper-realistic product videos, 3D AI avatar promotions, and multilingual ad assets formatted for Meta & YouTube.
+          </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">UGC Formats</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">4K Video AI</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">High Ad-CTR</span>
+</div>
+<a class="mt-2 min-h-[44px] rounded-lg bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-tertiary-fixed transition-colors" href="https://wa.me/918122599306?text=Hi%20NexusFlow%2C%20let%27s%20create%20AI-powered%20video%20commercials." rel="noopener noreferrer" target="_blank">
+<span>Produce AI Ads</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</article>
+<!-- 6. AI Voice Agent – Customer Calling & Sales -->
+<article class="p-space-md rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm hover:shadow-lg transition-shadow">
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">support_agent</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">24/7 Automation</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-primary">6. AI Voice Agent (Calling & Sales)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Humanlike telephone agents for instant inbound customer support, qualification calls, outbound follow-ups, and calendar booking in regional accents.
+          </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Zero Latency</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Calendar Sync</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Tamil & English</span>
+</div>
+<a class="mt-2 min-h-[44px] rounded-lg bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-tertiary-fixed transition-colors" href="https://wa.me/918122599306?text=Hi%20NexusFlow%2C%20I%20want%20to%20deploy%20an%20AI%20Voice%20Agent%20for%20my%20business." rel="noopener noreferrer" target="_blank">
+<span>Deploy Voice Agent</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</article>
+<!-- 7. Personal Portfolio Development -->
+<article class="p-space-md rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm hover:shadow-lg transition-shadow">
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-xl bg-secondary-container flex items-center justify-center text-on-secondary-container shadow-sm">
+<span class="material-symbols-outlined text-[24px]">badge</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">Personal Branding</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-primary">7. Elite Personal Portfolios</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Stand out in global tech and executive hiring. Minimalist, interactive portfolios designed specifically for software engineers, freelancers, and executives.
+          </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Custom Domain</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">GitHub & PDF Sync</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Micro-Animations</span>
+</div>
+<a class="mt-2 min-h-[44px] rounded-lg bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-tertiary-fixed transition-colors" href="https://wa.me/918122599306?text=Hi%20NexusFlow%2C%20I%20want%20to%20build%20my%20Personal%20Portfolio." rel="noopener noreferrer" target="_blank">
+<span>Build My Portfolio</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</article>
+<!-- 8. Canva Posters & Graphic Design -->
+<article class="p-space-md rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-space-sm hover:shadow-lg transition-shadow">
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed shadow-sm">
+<span class="material-symbols-outlined text-[24px]">palette</span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">Fast Turnaround</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-primary">8. Canva & Graphic Creatives</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Polished social media branding kits, event banners, sales flyers, Instagram story bundles, and fully editable Canva source templates.
+          </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Editable Files</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Brand Cohesion</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-high text-on-surface font-label-sm text-label-sm">Same-Day Delivery</span>
+</div>
+<a class="mt-2 min-h-[44px] rounded-lg bg-surface-container-high text-primary font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-tertiary-fixed transition-colors" href="https://wa.me/918122599306?text=Hi%20NexusFlow%2C%20I%20need%20Canva%20Posters%20and%20Graphic%20Design%20kits." rel="noopener noreferrer" target="_blank">
+<span>Order Creative Assets</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</article>
+</div>
+</section>
+<!-- Interactive 4-Step Agency Workflow: How We Work -->
+<section class="px-gutter-mobile pb-space-xl flex flex-col gap-space-md">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-sm bg-tertiary"></span>
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">Flawless Execution</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary">How we deliver on time, every time.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Our transparent 4-stage process guarantees predictable results without the traditional agency bloat.</p>
+</div>
+<div class="space-y-3">
+<!-- Step 1 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low shadow-sm flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline-sm text-headline-sm shrink-0">1</div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-headline-sm text-primary">Requirement & Discovery</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            We review your direct goals via WhatsApp or short call, gather references, and identify your target metrics.
+          </p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low shadow-sm flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-full bg-tertiary-container text-on-tertiary flex items-center justify-center font-headline-sm text-headline-sm shrink-0">2</div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-headline-sm text-primary">Transparent Scope & Quotation</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            No surprise add-ons. You receive an itemized proposal with clear milestones, timelines, and fixed upfront costs.
+          </p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low shadow-sm flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-on-secondary font-headline-sm text-headline-sm shrink-0">3</div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-headline-sm text-primary">Agile Dev & AI Synthesis</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            Development kicks off immediately. We harness proprietary AI accelerators to shorten standard cycle times by 60%.
+          </p>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="p-space-md rounded-2xl bg-surface-container-low shadow-sm flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center font-headline-sm text-headline-sm shrink-0">4</div>
+<div class="flex flex-col">
+<h4 class="font-headline-sm text-headline-sm text-primary">Review, Revisions & Final Handover</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+            You review sandbox demos, request revisions, and receive all full source codes, designs, credentials, and video files.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Project Showcase -->
+<section class="px-gutter-mobile pb-space-xl flex flex-col gap-space-md">
+<div class="flex justify-between items-end">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">Proof of Work</span>
+<h2 class="font-headline-md text-headline-md text-primary">Featured Deliverables</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Real Studio Case Studies</span>
+</div>
+<!-- Case Study Card 1 -->
+<div class="rounded-2xl bg-surface-container-lowest shadow-md overflow-hidden flex flex-col">
+<img class="w-full h-44 object-cover" data-alt="Sophisticated SaaS CRM dashboard for a financial institution showing real-time transaction tracking and analytics charts with dark navy and gold user interface components" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpVauZrAwbKUmg-lyLa9ffARVE9qyK77lFbSUjABVy6agFSz7ugD2nnaIPwsD0ebFtiSwe1BmuIvAlSBHRcrweyv6jvRVdRV3FGwvbWQCgQBHMD3us4b40YPQrtpTMFVsJ4gaBQ-JgtpzhgeS9Je9diCXYy5EAbQutMWmpSPklcnEwCreltz0NUzLl1r9YW_GMLu1VPv0jRgp2GmejN9FiNX9PV-h9lZGwAs-ZtEY"/>
+<div class="p-space-md flex flex-col gap-2">
+<div class="flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-tertiary font-bold uppercase">FinTech Automation</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Delivered in 10 Days</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Scalable Multi-Agent CRM Engine</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Engineered custom lead triage pipeline integrating inbound WhatsApp API, webhook payment notifications, and real-time revenue analytics.
+        </p>
+<div class="flex items-center gap-2 pt-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">+310% Conversion</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">Automated Triage</span>
+</div>
+</div>
+</div>
+<!-- Case Study Card 2 -->
+<div class="rounded-2xl bg-surface-container-lowest shadow-md overflow-hidden flex flex-col">
+<img class="w-full h-44 object-cover" data-alt="High fashion luxury perfume video commercial screenshot with cinematic mist, golden light rays, and premium typography rendered with generative AI visual models" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXbn_N07PBe_VrNplGa7wLEp2sObxA8B4u0M_amCc0WVm6Iuc7i4UGOq1C_Og0vK-IGpJ3n4ih8DXhxTdJy50oWMwrfti3SVcsOuer_F24VDB8qGecMGA8i3nx6550NigvtsIqHpEpifnZTkUANWtwOywYoc_3o3lBWYJFKw7hNozjqz6o-piMvrgm6ozbqfhlQhCI50Ykm1A0bH0__-EstDZmkKL155MsGiHwBII"/>
+<div class="p-space-md flex flex-col gap-2">
+<div class="flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-tertiary font-bold uppercase">E-Commerce Brand Campaign</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Delivered in 72 Hours</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Cinematic AI Commercial Reel Suite</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Produced 6 high-conversion AI video commercials with studio audio mixing, generating over 1.2M organic impressions across reels.
+        </p>
+<div class="flex items-center gap-2 pt-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">4.8x ROAS</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">Full 4K UGC</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Verified Testimonials -->
+<section class="px-gutter-mobile pb-space-xl flex flex-col gap-space-md">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">Client Feedback</span>
+<h2 class="font-headline-md text-headline-md text-primary">What founders say about NexusFlow.</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Verified demo partner reviews from our production roster.</p>
+</div>
+<div class="space-y-3">
+<!-- Testimonial 1 -->
+<div class="p-space-md rounded-2xl bg-surface-container shadow-sm flex flex-col gap-2">
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+          "NexusFlow developed our company portal and integrated a smart AI inquiry bot. Our lead turnaround went from 4 hours to literally 45 seconds. The Coimbatore team was transparent, responsive, and ultra-professional."
+        </p>
+<div class="flex items-center gap-3 pt-1">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-md text-label-md">SK</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary">Senthil Kumar</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Founder, South Retail Logistics</span>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="p-space-md rounded-2xl bg-surface-container shadow-sm flex flex-col gap-2">
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+          "The AI video ads created for our fashion line looked better than productions that cost ten times more. The entire process took just 3 days from initial prompt script to 4K deliverables."
+        </p>
+<div class="flex items-center gap-3 pt-1">
+<div class="w-8 h-8 rounded-full bg-tertiary-container text-on-tertiary flex items-center justify-center font-label-md text-label-md">AM</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary">Ananya Mohan</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Marketing Director, Solis Apparel</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive FAQ Accordion -->
+<section class="px-gutter-mobile pb-space-xl flex flex-col gap-space-md">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">Transparent Answers</span>
+<h2 class="font-headline-md text-headline-md text-primary">Frequently Asked Questions</h2>
+</div>
+<div class="space-y-2.5">
+<!-- FAQ 1 -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<button class="w-full p-space-md flex items-center justify-between text-left font-headline-sm text-title-md text-primary" onclick="toggleFaq('faq-1')">
+<span>What is the typical delivery timeline?</span>
+<span class="material-symbols-outlined text-[20px] transition-transform duration-200" id="faq-1-icon">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md font-body-sm text-body-sm text-on-surface-variant" id="faq-1">
+          Depending on scope: Graphic design kits take 24–48 hours, AI Ads take 2–4 days, standard responsive websites take 5–9 days, and enterprise CRM solutions take 10–14 days with milestone check-ins.
+        </div>
+</div>
+<!-- FAQ 2 -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<button class="w-full p-space-md flex items-center justify-between text-left font-headline-sm text-title-md text-primary" onclick="toggleFaq('faq-2')">
+<span>Do I get 100% of the code & source files?</span>
+<span class="material-symbols-outlined text-[20px] transition-transform duration-200" id="faq-2-icon">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md font-body-sm text-body-sm text-on-surface-variant" id="faq-2">
+          Yes! Upon completion and balance settlement, full IP rights, GitHub repositories, Figma/Canva source links, and credentials are formally transferred to you with zero recurring licensing fees.
+        </div>
+</div>
+<!-- FAQ 3 -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<button class="w-full p-space-md flex items-center justify-between text-left font-headline-sm text-title-md text-primary" onclick="toggleFaq('faq-3')">
+<span>How many revision cycles are included?</span>
+<span class="material-symbols-outlined text-[20px] transition-transform duration-200" id="faq-3-icon">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md font-body-sm text-body-sm text-on-surface-variant" id="faq-3">
+          Every project includes 2 to 3 revision cycles at each major checkpoint. We work closely with you until the output matches your exact brand guidelines and performance criteria.
+        </div>
+</div>
+<!-- FAQ 4 -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<button class="w-full p-space-md flex items-center justify-between text-left font-headline-sm text-title-md text-primary" onclick="toggleFaq('faq-4')">
+<span>Can I coordinate directly on WhatsApp?</span>
+<span class="material-symbols-outlined text-[20px] transition-transform duration-200" id="faq-4-icon">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md font-body-sm text-body-sm text-on-surface-variant" id="faq-4">
+          Absolutely. We run dedicated 1-on-1 WhatsApp groups for fast updates, instant previews, voice notes, and urgent feedback so you never wait days for email responses.
+        </div>
+</div>
+</div>
+</section>
+<!-- Big Studio CTA Banner -->
+<section class="px-gutter-mobile pb-space-xl">
+<div class="p-6 rounded-2xl bg-gradient-to-br from-primary via-primary-container to-primary text-on-primary shadow-xl flex flex-col gap-4 text-center items-center">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary">
+<span class="material-symbols-outlined text-[24px]">bolt</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<h3 class="font-headline-md text-headline-md text-on-primary">Ready to accelerate your business?</h3>
+<p class="font-body-sm text-body-sm text-on-primary/80 max-w-xs mx-auto">
+          Start your project today with Coimbatore's premier AI freelancing studio. Get your free scope audit in under 2 hours.
+        </p>
+</div>
+<a class="min-h-[48px] w-full rounded-xl bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md flex items-center justify-center gap-2 shadow-md active:scale-95 transition-transform" href="https://wa.me/918122599306?text=Hi%20NexusFlow%20AI%20Team%2C%20I%20am%20ready%20to%20start%20my%20project%20now!" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Chat on WhatsApp (+91 81225 99306)</span>
+</a>
+</div>
+</section>
+<!-- Agency Location & Comprehensive Mobile Footer -->
+<footer class="px-gutter-mobile pt-space-lg pb-space-xl bg-surface-container-high rounded-t-3xl flex flex-col gap-space-md">
+<!-- Brand Info -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-primary text-on-primary flex items-center justify-center font-headline-sm text-headline-sm font-bold">N</div>
+<span class="font-headline-sm text-headline-sm text-primary">NexusFlow AI Studio</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Architecting intelligent enterprise CRM, web technologies, and generative commercial video production from Coimbatore to the world.
+      </p>
+</div>
+<!-- Contact & Geo Coordinates -->
+<div class="flex flex-col gap-2 p-3.5 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-tertiary text-[20px] mt-0.5">location_on</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Physical Location</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Coimbatore, Tamil Nadu, India — 641001</span>
+</div>
+</div>
+<div class="flex items-start gap-2.5 pt-1">
+<span class="material-symbols-outlined text-tertiary text-[20px] mt-0.5">mail</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Official Email</span>
+<a class="font-body-sm text-body-sm text-primary hover:underline" href="mailto:ljlogeshjana@gmail.com">ljlogeshjana@gmail.com</a>
+</div>
+</div>
+<div class="flex items-start gap-2.5 pt-1">
+<span class="material-symbols-outlined text-tertiary text-[20px] mt-0.5">phone_iphone</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">Direct Mobile / WhatsApp</span>
+<a class="font-body-sm text-body-sm text-primary hover:underline" href="tel:+918122599306">+91 81225 99306</a>
+</div>
+</div>
+</div>
+<!-- Quick Navigation Links -->
+<div class="grid grid-cols-2 gap-2 text-body-sm font-body-sm">
+<a class="text-on-surface-variant hover:text-primary" href="#services-list">• Intelligent CRM</a>
+<a class="text-on-surface-variant hover:text-primary" href="#services-list">• Web Engineering</a>
+<a class="text-on-surface-variant hover:text-primary" href="#services-list">• Market Research</a>
+<a class="text-on-surface-variant hover:text-primary" href="#services-list">• AI Commercial Reels</a>
+<a class="text-on-surface-variant hover:text-primary" href="#services-list">• Voice Agents</a>
+<a class="text-on-surface-variant hover:text-primary" href="#services-list">• Canva Graphic Kits</a>
+</div>
+<div class="flex items-center justify-between pt-2 text-on-surface-variant text-label-sm font-label-sm">
+<span>© 2025 NexusFlow AI. All rights reserved.</span>
+<span class="flex items-center gap-1 text-tertiary font-bold"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>Verified Agency</span>
+</div>
+</footer>
+</div>
+<script>
+  function switchHeroShowcase(tabId) {
+    const tabs = ['crm', 'web', 'ads', 'voice'];
+    tabs.forEach(t => {
+      const content = document.getElementById('content-' + t);
+      const btn = document.getElementById('tab-' + t);
+      if (content && btn) {
+        if (t === tabId) {
+          content.classList.remove('hidden');
+          content.classList.add('flex');
+          btn.classList.add('bg-tertiary-container', 'text-on-tertiary');
+          btn.classList.remove('text-on-primary/70');
+        } else {
+          content.classList.add('hidden');
+          content.classList.remove('flex');
+          btn.classList.remove('bg-tertiary-container', 'text-on-tertiary');
+          btn.classList.add('text-on-primary/70');
+        }
+      }
+    });
+  }
+
+  function toggleFaq(id) {
+    const el = document.getElementById(id);
+    const icon = document.getElementById(id + '-icon');
+    if (el) {
+      const isHidden = el.classList.contains('hidden');
+      if (isHidden) {
+        el.classList.remove('hidden');
+        if (icon) icon.classList.add('rotate-180');
+      } else {
+        el.classList.add('hidden');
+        if (icon) icon.classList.remove('rotate-180');
+      }
+    }
+  }
+</script></main><aside class="fixed bottom-24 right-4 z-40"><a class="flex items-center gap-2 pl-3 pr-4 py-2.5 rounded-full bg-primary-container text-on-primary shadow-[0_12px_28px_rgba(23,36,81,0.28)] hover:bg-primary transition-all active:scale-95" href="https://wa.me/918122599306" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px] text-tertiary-container">forum</span><span class="font-label-md text-label-md text-on-primary">WhatsApp</span></a></aside><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_16px_rgba(23,36,81,0.06)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-20 px-gutter-mobile"><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 min-w-[44px] min-h-[44px] transition-colors text-primary font-bold" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">grid_view</span><span class="font-label-sm text-label-sm leading-tight">Home</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="services" href="#"><span class="material-symbols-outlined text-[24px]">dataset</span><span class="font-label-sm text-label-sm leading-tight">Services</span></a><div class="relative -top-4"><a class="flex flex-col items-center justify-center w-14 h-14 rounded-full bg-tertiary-container text-on-tertiary shadow-[0_0_20px_rgba(213,176,68,0.4)] active:scale-95 transition-transform" data-path="enquire" href="#"><span class="material-symbols-outlined text-[28px]">rocket_launch</span><span class="sr-only">Enquire / Get Started</span></a></div><a class="flex flex-col items-center justify-center gap-0.5 min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="client-portal" href="#"><span class="material-symbols-outlined text-[24px]">folder_shared</span><span class="font-label-sm text-label-sm leading-tight">Portal</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="admin-portal" href="#"><span class="material-symbols-outlined text-[24px]">verified_user</span><span class="font-label-sm text-label-sm leading-tight">Admin</span></a></div></nav></body></html>

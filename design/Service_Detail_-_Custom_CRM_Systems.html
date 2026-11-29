@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-variant": "#e4e2e1", "on-background": "#1b1c1c", "on-surface-variant": "#45464f", "on-primary-container": "#808cbf", "on-tertiary-container": "#503d00", "surface-container": "#f0eded", "on-primary": "#ffffff", "primary-fixed": "#dce1ff", "tertiary-container": "#cca83c", "surface-container-low": "#f6f3f2", "surface-bright": "#fcf9f8", "secondary-fixed": "#dde1ff", "surface-container-lowest": "#ffffff", "secondary-container": "#bcc6fe", "surface-container-highest": "#e4e2e1", "on-tertiary-fixed-variant": "#584400", "primary": "#000e3c", "surface-tint": "#505c8c", "surface": "#fcf9f8", "on-primary-fixed": "#091845", "on-tertiary-fixed": "#241a00", "inverse-on-surface": "#f3f0ef", "error-container": "#ffdad6", "inverse-primary": "#b8c4fb", "on-error-container": "#93000a", "tertiary-fixed": "#ffe08e", "primary-container": "#172451", "on-tertiary": "#ffffff", "surface-dim": "#dcd9d9", "outline": "#767680", "on-secondary": "#ffffff", "secondary-fixed-dim": "#b9c4fb", "secondary": "#515c8d", "error": "#ba1a1a", "on-surface": "#1b1c1c", "outline-variant": "#c6c5d0", "inverse-surface": "#303030", "on-secondary-fixed": "#0b1745", "on-secondary-fixed-variant": "#394473", "tertiary": "#755b00", "primary-fixed-dim": "#b8c4fb", "on-secondary-container": "#475282", "tertiary-fixed-dim": "#e9c254", "on-primary-fixed-variant": "#384473", "on-error": "#ffffff", "surface-container-high": "#eae7e7", "background": "#fcf9f8" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter-mobile": "1rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "margin": "2.5rem", "margin-mobile": "1rem", "space-md": "1rem", "space-xs": "0.25rem", "gutter": "1.5rem" }, fontFamily: { "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "label-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "display-mobile": ["Plus Jakarta Sans"], "body-md": ["Inter"], "label-md": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "display": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"] }, fontSize: { "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }], "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "display-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }], "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "display": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-gutter-mobile flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-xs"><button class="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container-high transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[22px]">arrow_back</span></button><img alt="NexusFlow AI Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDJj7NneYauFS61oV8Pjvz2-t3aAmbdgRZaSQWPbd5Kq6OpIPkti3KtxnzJ2I-Y-Oi11Qi8M42US6BMW0NW6_727pNBBbj60yg_4ELbSf5e4Fa5fQ5rRoeOH3Z04LoWkHq_xhW-UkoulrLcdLnp3YBMxD6mLuzGjpwE5Pi0qUBoJlicqRFh_89P5nPejRmXb96OBfdMcj3nhomvWfrUyDxW_5bUpfLTsSGuITcnjz4"/><h1 class="font-headline-sm text-title-md text-primary-container truncate max-w-[150px]">Service Detail</h1></div><div class="flex items-center gap-space-xs"><a class="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-full bg-surface-container-high text-primary hover:bg-tertiary-fixed transition-colors" href="https://wa.me/918122599306" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">chat</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-safe bg-surface"><div class="flex flex-col w-full pb-28">
+<!-- Top Service Selector / Switcher Pill Bar -->
+<div class="px-gutter-mobile py-space-sm bg-surface-container-low flex items-center justify-between gap-space-xs overflow-x-auto no-scrollbar">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm shadow-sm whitespace-nowrap">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">hub</span>
+<span>Custom CRM</span>
+</button>
+<a class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-highest text-on-surface-variant hover:text-primary font-label-sm text-label-sm whitespace-nowrap transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">record_voice_over</span>
+<span>AI Voice Agents</span>
+</a>
+<a class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-highest text-on-surface-variant hover:text-primary font-label-sm text-label-sm whitespace-nowrap transition-colors" href="#">
+<span class="material-symbols-outlined text-[16px]">devices</span>
+<span>Web & App Dev</span>
+</a>
+</div>
+<!-- Hero Header Section -->
+<section class="px-gutter-mobile pt-space-md pb-space-lg bg-surface">
+<!-- Badges Row -->
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed/20 text-on-tertiary-fixed-variant font-label-sm text-label-sm mb-3">
+<span class="material-symbols-outlined text-[14px] text-tertiary">verified</span>
+<span>Custom Built • Cloud Ready • Mobile-First</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight mb-2">
+      Custom Business CRM Systems & Workflows
+    </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+      Engineered specifically around your pipeline. Autonomous routing, native WhatsApp records, and zero recurring user-license penalties.
+    </p>
+<!-- Key Metrics Highlight Bento -->
+<div class="grid grid-cols-3 gap-2.5">
+<div class="p-3 rounded-lg bg-surface-container flex flex-col justify-center items-center text-center">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">100%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-0.5">Code Ownership</span>
+</div>
+<div class="p-3 rounded-lg bg-surface-container flex flex-col justify-center items-center text-center">
+<span class="font-headline-sm text-headline-sm text-tertiary font-bold">$0</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-0.5">Per-Seat Fees</span>
+</div>
+<div class="p-3 rounded-lg bg-surface-container flex flex-col justify-center items-center text-center">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">< 3wks</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-0.5">Go-Live Turn</span>
+</div>
+</div>
+</section>
+<!-- Interactive Navigation Tabs -->
+<div class="sticky top-16 z-30 bg-surface/95 backdrop-blur-md px-gutter-mobile py-2 shadow-sm">
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1" id="tab-strip">
+<button class="tab-button px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm transition-all whitespace-nowrap" id="tab-btn-overview" onclick="switchTab('overview')">
+        Overview
+      </button>
+<button class="tab-button px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant hover:text-primary transition-all whitespace-nowrap" id="tab-btn-features" onclick="switchTab('features')">
+        Features & Modules
+      </button>
+<button class="tab-button px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant hover:text-primary transition-all whitespace-nowrap" id="tab-btn-preview" onclick="switchTab('preview')">
+        Live Mockup
+      </button>
+<button class="tab-button px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant hover:text-primary transition-all whitespace-nowrap" id="tab-btn-architecture" onclick="switchTab('architecture')">
+        Architecture
+      </button>
+<button class="tab-button px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant hover:text-primary transition-all whitespace-nowrap" id="tab-btn-pricing" onclick="switchTab('pricing')">
+        Tiers & Scope
+      </button>
+</div>
+</div>
+<!-- TAB PANES CONTAINER -->
+<div class="px-gutter-mobile pt-space-md space-y-space-lg">
+<!-- TAB 1: OVERVIEW -->
+<div class="tab-pane space-y-4" id="pane-overview">
+<div class="p-4 rounded-xl bg-surface-container-low shadow-sm">
+<div class="flex items-center gap-2.5 mb-3">
+<div class="w-9 h-9 rounded-lg bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[20px]">psychology</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-title-md text-primary">Intelligent Deal Velocity</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Built for teams shedding SaaS seat tax</p>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-3 leading-relaxed">
+          Generic SaaS suites force your business into rigid funnels while charging escalating monthly fees per user. We construct high-precision, proprietary database engines mapped directly to your operational SOPs.
+        </p>
+<div class="p-3 rounded-lg bg-surface-container-highest flex items-start gap-2.5">
+<span class="material-symbols-outlined text-tertiary text-[20px] shrink-0 mt-0.5">workspace_premium</span>
+<p class="font-body-sm text-body-sm text-on-surface font-medium">
+<strong>100% Custom code & proprietary ownership.</strong> You own the source code, databases, and deployment keys without perpetual license bloat.
+          </p>
+</div>
+</div>
+<!-- Quick Showcase Image -->
+<div class="relative rounded-xl overflow-hidden bg-primary-container shadow-sm aspect-[16/9]">
+<img class="w-full h-full object-cover" data-alt="Modern executive CRM dashboard user interface displayed on tablet and mobile mockup devices in a minimalist office setting, warm gold and deep midnight navy accents, clean data visualization graph, ultra crisp resolution" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsMwqY_MqYyoys1ZTYr4nsjuiKgrlDkCHSo2uE6VWISSzBs-icFQ3iJCiZjQnvE9fuVXTyqb66CNO_5-8LRIsBx_FO_LXokE_a2ZxhpfQMS0X_W2Vtub4aYAeVrgneK2Hh_1VIkwFlsj79vW8txYg9KO6v_5XjyT6upPPggoSQ5pU-ZurQkT3Jn8Pqr_uz5G43j9UbjUPkQOVcKu_sMj6Dc370QbaGRTHA4gEqaDs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent flex items-end p-4">
+<span class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-wider flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed animate-ping"></span>
+            Custom UI Tailored to Rep Workflows
+          </span>
+</div>
+</div>
+<!-- Deliverables Timeline & Milestones Breakdown -->
+<div class="p-4 rounded-xl bg-surface-container shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<h4 class="font-headline-sm text-title-md text-primary">Deployment Roadmap</h4>
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider font-bold">4 Phases</span>
+</div>
+<div class="space-y-4">
+<!-- Step 1 -->
+<div class="flex gap-3">
+<div class="flex flex-col items-center">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm">1</div>
+<div class="w-0.5 h-full bg-outline-variant mt-1"></div>
+</div>
+<div class="pb-3">
+<h5 class="font-headline-sm text-body-md text-primary font-bold">Milestone 1: Wireframing & Schemas</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Entity relationship mapping, bespoke funnel UI mockups, and authorization matrix sign-off.</p>
+<span class="inline-block mt-1 font-label-sm text-label-sm text-on-surface-variant">Days 1 - 4</span>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex gap-3">
+<div class="flex flex-col items-center">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm">2</div>
+<div class="w-0.5 h-full bg-outline-variant mt-1"></div>
+</div>
+<div class="pb-3">
+<h5 class="font-headline-sm text-body-md text-primary font-bold">Milestone 2: Pipeline Config & Automations</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Custom stage webhooks, instant WhatsApp templates, automated calendar & contract triggers.</p>
+<span class="inline-block mt-1 font-label-sm text-label-sm text-on-surface-variant">Days 5 - 11</span>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex gap-3">
+<div class="flex flex-col items-center">
+<div class="w-7 h-7 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm">3</div>
+<div class="w-0.5 h-full bg-outline-variant mt-1"></div>
+</div>
+<div class="pb-3">
+<h5 class="font-headline-sm text-body-md text-primary font-bold">Milestone 3: Data Migration & Sync</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cleaning legacy contact CSVs, field transformation, and bidirectional ERP/QuickBooks connectors.</p>
+<span class="inline-block mt-1 font-label-sm text-label-sm text-on-surface-variant">Days 12 - 16</span>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="flex gap-3">
+<div class="flex flex-col items-center">
+<div class="w-7 h-7 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-bold flex items-center justify-center font-label-sm text-label-sm">4</div>
+</div>
+<div>
+<h5 class="font-headline-sm text-body-md text-primary font-bold">Milestone 4: Training & Production Handover</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Role testing (Admin, Reps), team onboarding video library, and full repository IP transfer.</p>
+<span class="inline-block mt-1 font-label-sm text-label-sm text-tertiary font-bold">Days 17 - 21 (Go-Live)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 2: DETAILED FEATURES & MODULES -->
+<div class="tab-pane hidden space-y-4" id="pane-features">
+<div class="bg-surface-container-low p-4 rounded-xl shadow-sm space-y-4">
+<div>
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider font-bold">Core Capabilities</span>
+<h3 class="font-headline-sm text-title-md text-primary">Engineered Modules</h3>
+</div>
+<!-- Feature Card 1 -->
+<div class="p-3.5 rounded-lg bg-surface-container-lowest shadow-sm">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-md bg-primary-fixed flex items-center justify-center text-on-primary-fixed shrink-0">
+<span class="material-symbols-outlined text-[18px]">view_kanban</span>
+</div>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-body-md text-primary font-semibold">Lead & Deal Pipeline Stages</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Dynamic kanban boards with custom status gates, SLA countdown timers, and autonomous webhook dispatchers when deals linger past predefined thresholds.
+              </p>
+<div class="pt-1 flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">Auto-Routing</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">Deal Decay Alert</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Feature Card 2 -->
+<div class="p-3.5 rounded-lg bg-surface-container-lowest shadow-sm">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-md bg-secondary-container flex items-center justify-center text-on-secondary-container shrink-0">
+<span class="material-symbols-outlined text-[18px]">forum</span>
+</div>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-body-md text-primary font-semibold">Customer DB & WhatsApp Chat Logs</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Unified contact timeline capturing multi-channel interactions, automated WhatsApp chat record transcription, call notes, and document vaulting.
+              </p>
+<div class="pt-1 flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">Meta Cloud API</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">Full History Vault</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Feature Card 3 -->
+<div class="p-3.5 rounded-lg bg-surface-container-lowest shadow-sm">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-md bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed shrink-0">
+<span class="material-symbols-outlined text-[18px]">security</span>
+</div>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-body-md text-primary font-semibold">Granular Role-Based Access (RBAC)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Multi-tier privilege matrices: Executive Admin (all org data), Field Sales Reps (isolated territory leads only), and Support Leads (ticket records).
+              </p>
+<div class="pt-1 flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">Rep Privacy Shield</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">Field-Level Masking</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Feature Card 4 -->
+<div class="p-3.5 rounded-lg bg-surface-container-lowest shadow-sm">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-md bg-surface-container-highest flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">query_stats</span>
+</div>
+<div class="space-y-1">
+<h4 class="font-headline-sm text-body-md text-primary font-semibold">Revenue Analytics & PDF/CSV Export</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Real-time conversion funnels, rep quota pacing, pipeline forecast simulations, and one-tap generation of branded executive audit decks.
+              </p>
+<div class="pt-1 flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">Instant PDF Engine</span>
+<span class="px-2 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface">Scheduled Summaries</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 3: INTERACTIVE SAMPLE CRM PREVIEW (MOBILE CONTAINER) -->
+<div class="tab-pane hidden space-y-3" id="pane-preview">
+<div class="text-center mb-1">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider font-bold">Interactive Sandbox Mockup</span>
+<h3 class="font-headline-sm text-title-md text-primary">Live Field Representative View</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Simulate moving deals & reviewing live WhatsApp telemetry</p>
+</div>
+<!-- Smartphone Frame Container -->
+<div class="w-full bg-primary-container p-3 rounded-2xl shadow-xl">
+<div class="bg-surface rounded-xl p-3 shadow-inner space-y-3 text-on-surface">
+<!-- Mock Phone Bar -->
+<div class="flex justify-between items-center pb-2 border-b-0">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed"></span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Apex Realty CRM • Pipeline</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container px-2 py-0.5 rounded-full">Rep: Alex R.</span>
+</div>
+<!-- Quick Metrics inside mockup -->
+<div class="grid grid-cols-2 gap-2">
+<div class="p-2 rounded bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Open Deals</span>
+<span class="font-headline-sm text-body-md text-primary font-bold">$184,200</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Conv. Rate</span>
+<span class="font-headline-sm text-body-md text-tertiary font-bold">29.4% (+4.2%)</span>
+</div>
+</div>
+<!-- Interactive Deal Cards Column -->
+<div class="space-y-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Active Deals (Stage: Proposal)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 leads</span>
+</div>
+<!-- Deal Card A -->
+<div class="p-2.5 rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex justify-between items-start">
+<div>
+<h6 class="font-headline-sm text-body-sm text-primary font-bold">Horizon Capital Ltd</h6>
+<span class="font-body-sm text-label-sm text-on-surface-variant">POC: Marcus Vance</span>
+</div>
+<span class="font-headline-sm text-body-sm text-tertiary font-bold">$65,000</span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant bg-surface-container px-1.5 py-0.5 rounded">
+<span class="material-symbols-outlined text-[12px] text-tertiary">chat</span>
+                  WhatsApp Logged (2h ago)
+                </span>
+<button class="px-2 py-1 rounded bg-primary text-on-primary font-label-sm text-label-sm" onclick="toggleMockLead(this)">
+                  Advance Stage
+                </button>
+</div>
+</div>
+<!-- Deal Card B -->
+<div class="p-2.5 rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex justify-between items-start">
+<div>
+<h6 class="font-headline-sm text-body-sm text-primary font-bold">Solaria Health Clinics</h6>
+<span class="font-body-sm text-label-sm text-on-surface-variant">POC: Dr. Aisha Rao</span>
+</div>
+<span class="font-headline-sm text-body-sm text-tertiary font-bold">$42,500</span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant bg-surface-container px-1.5 py-0.5 rounded">
+<span class="material-symbols-outlined text-[12px]">schedule</span>
+                  Followup: Today 4:00 PM
+                </span>
+<button class="px-2 py-1 rounded bg-surface-container-highest text-primary font-label-sm text-label-sm" onclick="toggleMockLead(this)">
+                  View Dossier
+                </button>
+</div>
+</div>
+</div>
+<!-- Mini Inline Chart Preview -->
+<div class="p-2.5 rounded-lg bg-surface-container-low">
+<div class="flex justify-between items-center mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Weekly Conversion Pace</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Target Met</span>
+</div>
+<!-- Lightweight SVG Progress Sparkline -->
+<svg class="w-full h-8 text-tertiary" preserveaspectratio="none" viewbox="0 0 100 20">
+<polyline fill="none" points="0,18 18,12 36,15 54,6 72,9 90,2 100,4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></polyline>
+</svg>
+</div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-center text-on-surface-variant">All mock interfaces can be customized to match your company branding and nomenclature.</p>
+</div>
+<!-- TAB 4: ARCHITECTURE & SECURITY -->
+<div class="tab-pane hidden space-y-4" id="pane-architecture">
+<div class="p-4 rounded-xl bg-surface-container-low shadow-sm space-y-4">
+<h3 class="font-headline-sm text-title-md text-primary">Enterprise Architecture & Data Sovereignty</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Your customer intelligence is stored on dedicated infrastructure managed under your organization's cloud tenancy.
+        </p>
+<div class="space-y-3">
+<div class="p-3 rounded-lg bg-surface-container-lowest shadow-sm flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[22px]">database</span>
+<div>
+<h4 class="font-headline-sm text-body-md text-primary font-semibold">PostgreSQL & Redis Edge</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sub-50ms query responses, transaction isolation, and encrypted point-in-time automated backups.</p>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-lowest shadow-sm flex items-start gap-3">
+<span class="material-symbols-outlined text-tertiary text-[22px]">vpn_lock</span>
+<div>
+<h4 class="font-headline-sm text-body-md text-primary font-semibold">Zero-Knowledge Encrypted Logs</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">End-to-end data encryption in-transit (TLS 1.3) and at-rest (AES-256) with custom key rotation.</p>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container-lowest shadow-sm flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px]">cloud_sync</span>
+<div>
+<h4 class="font-headline-sm text-body-md text-primary font-semibold">Single-Tenant Cloud Deployments</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Deployed to your AWS, GCP, or DigitalOcean account. No co-mingled multi-tenant database risks.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 5: PRICING TIERS -->
+<div class="tab-pane hidden space-y-4" id="pane-pricing">
+<!-- Tier 1 -->
+<div class="p-4 rounded-xl bg-surface-container-low shadow-sm space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Fast Start</span>
+<h4 class="font-headline-sm text-title-md text-primary">Core Pipeline CRM</h4>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">$1,499</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ideal for specialized teams seeking a clutter-free deal pipeline and contact hub.</p>
+<ul class="font-body-sm text-body-sm text-on-surface space-y-1.5">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span>
+            Up to 5 pipeline workflows
+          </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span>
+            Lead management & interaction records
+          </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span>
+            CSV export & mobile responsive layout
+          </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span>
+            One-time cost, 0 monthly seat charges
+          </li>
+</ul>
+<button class="w-full py-2.5 rounded-lg bg-surface-container-highest text-primary font-label-md text-label-md hover:bg-tertiary-fixed transition-colors" onclick="prefillScope('Core Pipeline CRM')">
+          Select Core Scope
+        </button>
+</div>
+<!-- Tier 2 (Featured) -->
+<div class="p-4 rounded-xl bg-primary-container text-on-primary shadow-md space-y-3 relative overflow-hidden">
+<div class="absolute -right-8 top-3 rotate-45 bg-tertiary-fixed text-on-tertiary-fixed px-8 py-0.5 font-label-sm text-label-sm uppercase font-bold text-[10px]">
+          Most Popular
+        </div>
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-sm text-label-sm text-tertiary-fixed uppercase tracking-wider">Turnkey Agency / Enterprise</span>
+<h4 class="font-headline-sm text-title-md text-on-primary">Full Autonomous Suite</h4>
+</div>
+<span class="font-headline-sm text-headline-sm text-tertiary-fixed font-bold">$2,899</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-primary-container">Complete workflow automation, deep WhatsApp integrations, and role-based clearance.</p>
+<ul class="font-body-sm text-body-sm text-on-primary space-y-1.5">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">check_circle</span>
+            Unlimited team members & custom pipelines
+          </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">check_circle</span>
+            Two-way WhatsApp sync & auto-responders
+          </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">check_circle</span>
+            Role-Based Clearance (Admin, Rep, Support)
+          </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">check_circle</span>
+            Full source code handover & cloud deployment
+          </li>
+</ul>
+<button class="w-full py-2.5 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md font-bold shadow hover:brightness-105 transition-all" onclick="prefillScope('Full Autonomous Suite CRM')">
+          Select Autonomous Suite
+        </button>
+</div>
+</div>
+</div>
+<!-- Custom Service Enquiry Trigger & Drawer -->
+<section class="px-gutter-mobile pt-space-lg">
+<div class="p-4 rounded-xl bg-surface-container shadow-sm space-y-3">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-title-md text-primary">Need a Tailored Build?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Send your exact business workflow specs</p>
+</div>
+<button class="p-2 rounded-full bg-primary-container text-on-primary" id="form-toggle-btn" onclick="toggleEnquiryForm()">
+<span class="material-symbols-outlined text-[20px]" id="form-toggle-icon">expand_more</span>
+</button>
+</div>
+<!-- Expandable Form Container -->
+<form class="space-y-3 pt-2 hidden" id="enquiry-form" onsubmit="handleEnquirySubmit(event)">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1">Company / Organization</label>
+<input class="w-full px-3 py-2 rounded-lg bg-surface text-on-surface font-body-sm text-body-sm placeholder:text-outline outline-none focus:ring-1 focus:ring-tertiary" id="req-company" placeholder="e.g. Apex Global Realty" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1">Estimated Sales Reps / Users</label>
+<select class="w-full px-3 py-2 rounded-lg bg-surface text-on-surface font-body-sm text-body-sm outline-none focus:ring-1 focus:ring-tertiary" id="req-seats">
+<option>1 - 5 Representatives</option>
+<option>6 - 20 Representatives</option>
+<option>21 - 50 Representatives</option>
+<option>50+ Enterprise Scale</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1">Must-Have Integrations</label>
+<div class="grid grid-cols-2 gap-2 text-on-surface">
+<label class="flex items-center gap-2 p-2 rounded bg-surface font-body-sm text-body-sm">
+<input checked="" class="rounded accent-tertiary" type="checkbox"/>
+<span>WhatsApp API</span>
+</label>
+<label class="flex items-center gap-2 p-2 rounded bg-surface font-body-sm text-body-sm">
+<input checked="" class="rounded accent-tertiary" type="checkbox"/>
+<span>Payment Gateway</span>
+</label>
+<label class="flex items-center gap-2 p-2 rounded bg-surface font-body-sm text-body-sm">
+<input class="rounded accent-tertiary" type="checkbox"/>
+<span>QuickBooks / ERP</span>
+</label>
+<label class="flex items-center gap-2 p-2 rounded bg-surface font-body-sm text-body-sm">
+<input class="rounded accent-tertiary" type="checkbox"/>
+<span>AI Call Voice Bots</span>
+</label>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-1">Custom Notes or Existing CRM Pain Points</label>
+<textarea class="w-full px-3 py-2 rounded-lg bg-surface text-on-surface font-body-sm text-body-sm placeholder:text-outline outline-none focus:ring-1 focus:ring-tertiary" id="req-notes" placeholder="Tell us how you currently manage deals..." rows="3"></textarea>
+</div>
+<button class="w-full py-3 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-bold flex items-center justify-center gap-2 shadow hover:bg-primary-container transition-all" type="submit">
+<span class="material-symbols-outlined text-[18px]">send</span>
+          Transmit System Blueprint via WhatsApp
+        </button>
+</form>
+</div>
+</section>
+<!-- Global Fixed Direct Contact Footer Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-40 bg-surface/90 backdrop-blur-xl p-3 shadow-[0_-4px_16px_rgba(0,0,0,0.06)]">
+<div class="max-w-md mx-auto flex items-center gap-2">
+<!-- WhatsApp CTA -->
+<a class="flex-1 min-h-[44px] px-3 py-2 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center gap-2 font-label-md text-label-md font-bold shadow-sm active:scale-95 transition-transform" href="https://wa.me/918122599306?text=Hi%20NexusFlow%20AI,%20I'm%20interested%20in%20Building%20a%20Custom%20CRM" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Chat on WhatsApp</span>
+</a>
+<!-- Direct Email CTA -->
+<a class="min-h-[44px] min-w-[44px] px-3 py-2 rounded-xl bg-primary text-on-primary flex items-center justify-center font-label-md text-label-md shadow-sm active:scale-95 transition-transform" href="mailto:ljlogeshjana@gmail.com?subject=NexusFlow%20AI%20-%20Custom%20CRM%20Consultation">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</a>
+</div>
+</div>
+</div>
+<script>
+  function switchTab(tabId) {
+    const panes = ['overview', 'features', 'preview', 'architecture', 'pricing'];
+    panes.forEach(p => {
+      const paneEl = document.getElementById('pane-' + p);
+      const btnEl = document.getElementById('tab-btn-' + p);
+      if (paneEl && btnEl) {
+        if (p === tabId) {
+          paneEl.classList.remove('hidden');
+          btnEl.className = 'tab-button px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm transition-all whitespace-nowrap';
+        } else {
+          paneEl.classList.add('hidden');
+          btnEl.className = 'tab-button px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant hover:text-primary transition-all whitespace-nowrap';
+        }
+      }
+    });
+  }
+
+  function toggleEnquiryForm() {
+    const form = document.getElementById('enquiry-form');
+    const icon = document.getElementById('form-toggle-icon');
+    if (form.classList.contains('hidden')) {
+      form.classList.remove('hidden');
+      icon.innerText = 'expand_less';
+    } else {
+      form.classList.add('hidden');
+      icon.innerText = 'expand_more';
+    }
+  }
+
+  function prefillScope(tierName) {
+    const form = document.getElementById('enquiry-form');
+    if (form.classList.contains('hidden')) {
+      toggleEnquiryForm();
+    }
+    const notes = document.getElementById('req-notes');
+    notes.value = 'Interested in scope tier: ' + tierName + '. Please advise on delivery schedule.';
+    notes.scrollIntoView({ behavior: 'smooth' });
+    notes.focus();
+  }
+
+  function toggleMockLead(btn) {
+    if (btn.innerText.includes('Advance')) {
+      btn.innerText = 'Closed Won 🎉';
+      btn.className = 'px-2 py-1 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold';
+    } else if (btn.innerText.includes('Closed')) {
+      btn.innerText = 'Advance Stage';
+      btn.className = 'px-2 py-1 rounded bg-primary text-on-primary font-label-sm text-label-sm';
+    } else {
+      alert('Opening lead dossier modal preview.');
+    }
+  }
+
+  function handleEnquirySubmit(event) {
+    event.preventDefault();
+    const company = document.getElementById('req-company').value || 'Unspecified Org';
+    const seats = document.getElementById('req-seats').value;
+    const notes = document.getElementById('req-notes').value || 'No extra notes provided.';
+    const text = encodeURIComponent(`Hi NexusFlow AI, I submitted CRM Specs:\n- Company: ${company}\n- Team Size: ${seats}\n- Notes: ${notes}`);
+    window.open(`https://wa.me/918122599306?text=${text}`, '_blank');
+  }
+</script></main></body></html>

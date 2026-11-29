@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-variant": "#e4e2e1", "on-background": "#1b1c1c", "on-surface-variant": "#45464f", "on-primary-container": "#808cbf", "on-tertiary-container": "#503d00", "surface-container": "#f0eded", "on-primary": "#ffffff", "primary-fixed": "#dce1ff", "tertiary-container": "#cca83c", "surface-container-low": "#f6f3f2", "surface-bright": "#fcf9f8", "secondary-fixed": "#dde1ff", "surface-container-lowest": "#ffffff", "secondary-container": "#bcc6fe", "surface-container-highest": "#e4e2e1", "on-tertiary-fixed-variant": "#584400", "primary": "#000e3c", "surface-tint": "#505c8c", "surface": "#fcf9f8", "on-primary-fixed": "#091845", "on-tertiary-fixed": "#241a00", "inverse-on-surface": "#f3f0ef", "error-container": "#ffdad6", "inverse-primary": "#b8c4fb", "on-error-container": "#93000a", "tertiary-fixed": "#ffe08e", "primary-container": "#172451", "on-tertiary": "#ffffff", "surface-dim": "#dcd9d9", "outline": "#767680", "on-secondary": "#ffffff", "secondary-fixed-dim": "#b9c4fb", "secondary": "#515c8d", "error": "#ba1a1a", "on-surface": "#1b1c1c", "outline-variant": "#c6c5d0", "inverse-surface": "#303030", "on-secondary-fixed": "#0b1745", "on-secondary-fixed-variant": "#394473", "tertiary": "#755b00", "primary-fixed-dim": "#b8c4fb", "on-secondary-container": "#475282", "tertiary-fixed-dim": "#e9c254", "on-primary-fixed-variant": "#384473", "on-error": "#ffffff", "surface-container-high": "#eae7e7", "background": "#fcf9f8" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter-mobile": "1rem", "space-xl": "2.5rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "margin": "2.5rem", "margin-mobile": "1rem", "space-md": "1rem", "space-xs": "0.25rem", "gutter": "1.5rem" }, fontFamily: { "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "label-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "display-mobile": ["Plus Jakarta Sans"], "body-md": ["Inter"], "label-md": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "display": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"] }, fontSize: { "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-sm": ["13px", { "lineHeight": "20px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700" }], "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "display-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }], "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "display": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-gutter-mobile flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-sm"><img alt="NexusFlow AI Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDJj7NneYauFS61oV8Pjvz2-t3aAmbdgRZaSQWPbd5Kq6OpIPkti3KtxnzJ2I-Y-Oi11Qi8M42US6BMW0NW6_727pNBBbj60yg_4ELbSf5e4Fa5fQ5rRoeOH3Z04LoWkHq_xhW-UkoulrLcdLnp3YBMxD6mLuzGjpwE5Pi0qUBoJlicqRFh_89P5nPejRmXb96OBfdMcj3nhomvWfrUyDxW_5bUpfLTsSGuITcnjz4"/><div class="flex flex-col"><div class="flex items-center gap-1"><span class="font-headline-sm text-title-md text-primary-container tracking-tight">NexusFlow</span><span class="px-1.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[10px] leading-none uppercase">AI</span></div><span class="font-label-sm text-[10px] text-tertiary flex items-center gap-0.5 leading-none"><span class="material-symbols-outlined text-[12px]">location_on</span>Coimbatore, TN</span></div></div><div class="flex items-center gap-space-xs"><a class="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-full bg-surface-container-high text-primary hover:bg-tertiary-fixed transition-colors" href="https://wa.me/918122599306" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">chat</span></a><button class="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-full bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-28 bg-surface"><div class="flex flex-col w-full pb-10">
+<!-- Hero / Introduction Badge & Header -->
+<section class="px-gutter-mobile pt-4 pb-2">
+<div class="flex items-center gap-2 mb-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+        AI-ACCELERATED SCOPING
+      </span>
+<span class="inline-flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container animate-pulse"></span>
+        Response ~2 Hours
+      </span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight">
+      Launch Your Project
+    </h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+      Bespoke execution tailored to high-growth teams. Complete 4 quick steps or sync via WhatsApp.
+    </p>
+</section>
+<!-- Step Progress Indicator -->
+<div class="px-gutter-mobile py-3 sticky top-16 z-30 bg-surface/95 backdrop-blur-md">
+<div class="bg-surface-container-low rounded-xl p-3 shadow-sm">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm flex items-center justify-center" id="step-badge">1</span>
+<span class="font-label-md text-label-md text-primary font-semibold" id="step-label-title">1. Select Service</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary" id="step-indicator-text">Step 1 of 4</span>
+</div>
+<!-- Track -->
+<div class="w-full bg-surface-variant h-1.5 rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-tertiary to-tertiary-container transition-all duration-300 rounded-full" id="progress-bar-fill" style="width: 25%;"></div>
+</div>
+<!-- Mini Step Pills -->
+<div class="grid grid-cols-4 gap-1.5 mt-2.5">
+<button class="step-nav-btn py-1 px-1 rounded-lg text-center transition-all bg-primary-container text-on-primary font-label-sm text-[10px]" data-step="1" onclick="goToStep(1)" type="button">1. Service</button>
+<button class="step-nav-btn py-1 px-1 rounded-lg text-center transition-all bg-surface-container-high text-on-surface-variant font-label-sm text-[10px]" data-step="2" onclick="goToStep(2)" type="button">2. Brief</button>
+<button class="step-nav-btn py-1 px-1 rounded-lg text-center transition-all bg-surface-container-high text-on-surface-variant font-label-sm text-[10px]" data-step="3" onclick="goToStep(3)" type="button">3. Budget</button>
+<button class="step-nav-btn py-1 px-1 rounded-lg text-center transition-all bg-surface-container-high text-on-surface-variant font-label-sm text-[10px]" data-step="4" onclick="goToStep(4)" type="button">4. Contact</button>
+</div>
+</div>
+</div>
+<!-- Main Multi-step Form -->
+<form class="px-gutter-mobile flex flex-col gap-4 mt-2" id="enquiry-form" onsubmit="event.preventDefault(); handleFormSubmit();">
+<!-- ==================== STEP 1: SELECT SERVICE ==================== -->
+<div class="step-panel flex flex-col gap-4" id="step-1">
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-tertiary">category</span>
+            Core Service Architecture
+          </span>
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">Required</span>
+</div>
+<div class="relative">
+<label class="sr-only" for="service-select">Choose Service</label>
+<select class="w-full bg-surface-container-low text-on-surface font-title-md text-title-md rounded-lg px-3.5 py-3 pr-10 appearance-none focus:outline-none focus:bg-surface-container shadow-inner" id="service-select" onchange="updateServiceContext(this.value)">
+<option selected="" value="crm">1. Building CRM Systems</option>
+<option value="website">2. Website Development</option>
+<option value="market_research">3. Market Research & Competitor Insights</option>
+<option value="biz_analysis">4. Business Analysis & Growth Insights</option>
+<option value="ai_ads">5. AI Ad Creation (UGC or Cinematic)</option>
+<option value="ai_voice">6. AI Voice Agent (Inbound/Outbound)</option>
+<option value="portfolio">7. Personal Portfolio Development</option>
+<option value="graphic_design">8. Canva Posters & Graphic Design</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant">expand_more</span>
+</div>
+<div class="flex items-start gap-2.5 p-3 rounded-lg bg-surface-container-low" id="service-summary-pill">
+<div class="w-8 h-8 rounded-lg bg-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px] text-on-tertiary-fixed" id="service-icon">hub</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-primary truncate" id="service-badge-title">Building CRM Systems</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant leading-tight" id="service-badge-desc">Tailored client relationship engines, pipeline automation, custom role permissions.</span>
+</div>
+</div>
+</div>
+<!-- Quick Highlights for Selected Service -->
+<div class="grid grid-cols-2 gap-2">
+<div class="bg-surface-container-low p-3 rounded-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-tertiary">verified_user</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-on-surface-variant leading-tight">Delivery Protocol</span>
+<span class="font-label-md text-label-md text-primary">Zero Downtime</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-3 rounded-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-tertiary-container">precision_manufacturing</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-on-surface-variant leading-tight">Stack Pipeline</span>
+<span class="font-label-md text-label-md text-primary">AI-Augmented</span>
+</div>
+</div>
+</div>
+<!-- Service Selection Visual Tiles -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-2.5 block uppercase tracking-wide">Or Switch Service Instantly</span>
+<div class="grid grid-cols-2 gap-2" id="service-grid-options">
+<button class="service-chip-card text-left p-2.5 rounded-lg bg-primary-container text-on-primary transition-all flex flex-col gap-1" data-val="crm" onclick="selectServiceByCard('crm')" type="button">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed">hub</span>
+<span class="font-label-sm text-label-sm font-semibold leading-tight">CRM Systems</span>
+<span class="font-body-sm text-[11px] opacity-80">Pipelines & Leads</span>
+</button>
+<button class="service-chip-card text-left p-2.5 rounded-lg bg-surface-container-low text-on-surface transition-all flex flex-col gap-1" data-val="website" onclick="selectServiceByCard('website')" type="button">
+<span class="material-symbols-outlined text-[18px] text-tertiary">web</span>
+<span class="font-label-sm text-label-sm font-semibold leading-tight">Website Dev</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Fast, SEO-first</span>
+</button>
+<button class="service-chip-card text-left p-2.5 rounded-lg bg-surface-container-low text-on-surface transition-all flex flex-col gap-1" data-val="ai_ads" onclick="selectServiceByCard('ai_ads')" type="button">
+<span class="material-symbols-outlined text-[18px] text-tertiary">movie_filter</span>
+<span class="font-label-sm text-label-sm font-semibold leading-tight">AI Ads & UGC</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Cinematic viral</span>
+</button>
+<button class="service-chip-card text-left p-2.5 rounded-lg bg-surface-container-low text-on-surface transition-all flex flex-col gap-1" data-val="ai_voice" onclick="selectServiceByCard('ai_voice')" type="button">
+<span class="material-symbols-outlined text-[18px] text-tertiary">record_voice_over</span>
+<span class="font-label-sm text-label-sm font-semibold leading-tight">AI Voice Agent</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Inbound/Outbound</span>
+</button>
+</div>
+</div>
+<!-- Navigation Next Step 1 -->
+<button class="w-full mt-2 py-3.5 px-4 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center gap-2 shadow-md active:scale-[0.99] transition-transform" onclick="goToStep(2)" type="button">
+<span>Proceed to Requirements</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<!-- ==================== STEP 2: REQUIREMENTS & FILES ==================== -->
+<div class="step-panel hidden flex flex-col gap-4" id="step-2">
+<!-- Dynamic Service-Specific Fields Box -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-tertiary">tune</span>
+            Specialized Scope Specifications
+          </span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[10px] uppercase">Service-Tuned</span>
+</div>
+<!-- CRM Fields Container -->
+<div class="dynamic-group flex flex-col gap-3" id="dynamic-crm">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1">Target Industry / Domain</label>
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg px-3 py-2.5 focus:outline-none focus:bg-surface-container" placeholder="e.g. Real Estate, Healthcare, SaaS, Retail" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1">Team Size</label>
+<select class="w-full bg-surface-container-low text-on-surface font-body-sm text-body-sm rounded-lg px-2.5 py-2.5 focus:outline-none">
+<option>1 - 10 seats</option>
+<option>11 - 50 seats</option>
+<option>51 - 200 seats</option>
+<option>200+ Enterprise</option>
+</select>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1">Monthly Leads</label>
+<select class="w-full bg-surface-container-low text-on-surface font-body-sm text-body-sm rounded-lg px-2.5 py-2.5 focus:outline-none">
+<option>< 500 leads/mo</option>
+<option>500 - 2,500/mo</option>
+<option>2,500 - 10,000/mo</option>
+<option>10,000+ high velocity</option>
+</select>
+</div>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1">Required Integrations</label>
+<div class="flex flex-wrap gap-1.5 mt-1">
+<label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm">
+<input checked="" class="accent-tertiary-container rounded" type="checkbox"/> WhatsApp API
+              </label>
+<label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm">
+<input checked="" class="accent-tertiary-container rounded" type="checkbox"/> Razorpay/Stripe
+              </label>
+<label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm">
+<input class="accent-tertiary-container rounded" type="checkbox"/> Google Workspace
+              </label>
+<label class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm">
+<input class="accent-tertiary-container rounded" type="checkbox"/> Zapier / Webhooks
+              </label>
+</div>
+</div>
+</div>
+<!-- AI Ads Fields Container -->
+<div class="dynamic-group hidden flex flex-col gap-3" id="dynamic-ai_ads">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1">Creative Ad Format</label>
+<div class="grid grid-cols-2 gap-2">
+<label class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low cursor-pointer">
+<input checked="" class="accent-tertiary-container" name="ad_type" type="radio" value="ugc"/>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary">Viral UGC Style</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">Avatar & Creator Hook</span>
+</div>
+</label>
+<label class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low cursor-pointer">
+<input class="accent-tertiary-container" name="ad_type" type="radio" value="cinematic"/>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary">Cinematic AI</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">3D Hyper-real visuals</span>
+</div>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1">Video Duration</label>
+<select class="w-full bg-surface-container-low text-on-surface font-body-sm text-body-sm rounded-lg px-2.5 py-2.5 focus:outline-none">
+<option>15s Quick Hook</option>
+<option selected="">30s High-Conversion</option>
+<option>60s Product Story</option>
+<option>Multi-variation Pack (3x)</option>
+</select>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1">Primary Network</label>
+<select class="w-full bg-surface-container-low text-on-surface font-body-sm text-body-sm rounded-lg px-2.5 py-2.5 focus:outline-none">
+<option>Instagram Reels</option>
+<option>YouTube Shorts</option>
+<option>TikTok / Meta Ads</option>
+<option>Omnichannel Pack</option>
+</select>
+</div>
+</div>
+</div>
+<!-- Business Analysis Fields Container -->
+<div class="dynamic-group hidden flex flex-col gap-3" id="dynamic-biz_analysis">
+<label class="font-label-sm text-label-sm text-on-surface-variant block">Deliverable Package Format</label>
+<div class="grid grid-cols-2 gap-2">
+<label class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low cursor-pointer">
+<input class="accent-tertiary-container" name="biz_pack" type="radio" value="report"/>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary">Executive Report</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">PDF Deep-Dive Data</span>
+</div>
+</label>
+<label class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low cursor-pointer">
+<input checked="" class="accent-tertiary-container" name="biz_pack" type="radio" value="presentation"/>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary">Report + PPT Deck</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">Boardroom Slide Deck</span>
+</div>
+</label>
+</div>
+</div>
+<!-- AI Voice Fields Container -->
+<div class="dynamic-group hidden flex flex-col gap-3" id="dynamic-ai_voice">
+<label class="font-label-sm text-label-sm text-on-surface-variant block">Call Routing Strategy</label>
+<div class="grid grid-cols-3 gap-1.5">
+<label class="p-2 rounded-lg bg-surface-container-low text-center cursor-pointer flex flex-col items-center">
+<input checked="" class="accent-tertiary-container mb-1" name="voice_mode" type="radio"/>
+<span class="font-label-sm text-[11px] text-primary">Inbound FAQ</span>
+</label>
+<label class="p-2 rounded-lg bg-surface-container-low text-center cursor-pointer flex flex-col items-center">
+<input class="accent-tertiary-container mb-1" name="voice_mode" type="radio"/>
+<span class="font-label-sm text-[11px] text-primary">Outbound Qual</span>
+</label>
+<label class="p-2 rounded-lg bg-surface-container-low text-center cursor-pointer flex flex-col items-center">
+<input class="accent-tertiary-container mb-1" name="voice_mode" type="radio"/>
+<span class="font-label-sm text-[11px] text-primary">Hybrid 24/7</span>
+</label>
+</div>
+</div>
+<!-- Website / Generic Container -->
+<div class="dynamic-group hidden flex flex-col gap-2" id="dynamic-generic">
+<label class="font-label-sm text-label-sm text-on-surface-variant block">Key System Feature Priority</label>
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg px-3 py-2 focus:outline-none" placeholder="e.g. Next.js 14, Headless CMS, Subscriptions, Stripe checkout" type="text"/>
+</div>
+</div>
+<!-- Project Scope Details -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<span class="font-label-md text-label-md text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-tertiary">edit_note</span>
+          Project Scope & Mission
+        </span>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1" for="project-title">Project Identifier / Title</label>
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg px-3 py-2.5 focus:outline-none focus:bg-surface-container" id="project-title" placeholder="e.g. Auto-Lead CRM Engine for Realty Hub" required="" type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1" for="project-objectives">Primary Objective & ROI Target</label>
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg px-3 py-2.5 focus:outline-none focus:bg-surface-container" id="project-objectives" placeholder="e.g. Reduce lead triage lag from 2 hours to 45 seconds" type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1" for="project-description">Detailed Description & Edge Cases</label>
+<textarea class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg p-3 focus:outline-none focus:bg-surface-container" id="project-description" placeholder="Elaborate on current pain points, tech stack prerequisites, or special user journeys..." rows="3"></textarea>
+</div>
+</div>
+<!-- File Upload Zone -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-tertiary">cloud_upload</span>
+            Asset & Document Depot
+          </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Max 25MB</span>
+</div>
+<div class="p-5 rounded-xl bg-surface-container-low flex flex-col items-center justify-center text-center cursor-pointer hover:bg-surface-container transition-colors relative" id="drop-zone" onclick="triggerFileUpload()">
+<input accept=".xlsx,.xls,.csv,.pdf,.jpg,.jpeg,.png" class="hidden" id="file-input" multiple="" onchange="handleFileSelection(event)" type="file"/>
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-primary text-[24px]">upload_file</span>
+</div>
+<span class="font-label-md text-label-md text-primary">Tap to pick files or snap photo</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Accepts Excel, CSV, PDF, JPG, PNG</span>
+</div>
+<!-- Selected files tray -->
+<div class="hidden flex flex-col gap-1.5" id="file-tray">
+<span class="font-label-sm text-[11px] text-on-surface-variant">Attached Deliverables / Context:</span>
+<div class="flex flex-col gap-1" id="file-list"></div>
+</div>
+<div class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-high/60">
+<span class="material-symbols-outlined text-[16px] text-tertiary shrink-0">lock</span>
+<p class="font-body-sm text-[11px] text-on-surface-variant leading-snug">
+<strong>Strict Confidentiality:</strong> All uploaded proprietary data is encrypted end-to-end under signed mutual NDA protections.
+          </p>
+</div>
+</div>
+<!-- Navigation Step 2 -->
+<div class="grid grid-cols-2 gap-2 mt-1">
+<button class="py-3 px-4 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center gap-1.5" onclick="goToStep(1)" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Back</span>
+</button>
+<button class="py-3 px-4 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center gap-1.5 shadow-md" onclick="goToStep(3)" type="button">
+<span>Budget & Timing</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- ==================== STEP 3: BUDGET & TIMELINE ==================== -->
+<div class="step-panel hidden flex flex-col gap-4" id="step-3">
+<!-- Budget Range Picker -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-tertiary">payments</span>
+            Estimated Budget Allocation
+          </span>
+<span class="font-label-sm text-label-sm text-tertiary">Flexible</span>
+</div>
+<div class="flex flex-col gap-2">
+<label class="budget-pill flex items-center justify-between p-3 rounded-xl bg-surface-container-low cursor-pointer transition-all">
+<div class="flex items-center gap-3">
+<input class="accent-tertiary-container w-4 h-4" name="budget_tier" type="radio" value="tier_1"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary">Under ₹15,000 / $200</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Starter sprint, MVP, or single graphic asset pack</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">speed</span>
+</label>
+<label class="budget-pill flex items-center justify-between p-3 rounded-xl bg-primary-container text-on-primary cursor-pointer transition-all">
+<div class="flex items-center gap-3">
+<input checked="" class="accent-tertiary-container w-4 h-4" name="budget_tier" type="radio" value="tier_2"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-primary">₹15,000 - ₹50,000 / $600</span>
+<span class="font-body-sm text-[11px] text-on-primary-container">Growth sprint, custom multi-page site, basic AI agent</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-container text-on-tertiary font-label-sm text-[10px]">POPULAR</span>
+</label>
+<label class="budget-pill flex items-center justify-between p-3 rounded-xl bg-surface-container-low cursor-pointer transition-all">
+<div class="flex items-center gap-3">
+<input class="accent-tertiary-container w-4 h-4" name="budget_tier" type="radio" value="tier_3"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary">₹50,000 - ₹1,50,000 / $1,800</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Full CRM buildout, enterprise integrations & pipelines</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">domain</span>
+</label>
+<label class="budget-pill flex items-center justify-between p-3 rounded-xl bg-surface-container-low cursor-pointer transition-all">
+<div class="flex items-center gap-3">
+<input class="accent-tertiary-container w-4 h-4" name="budget_tier" type="radio" value="tier_4"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary">₹1,50,000+ / Custom Enterprise</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Dedicated squad, full autonomous telephony & BI stacks</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-tertiary">star</span>
+</label>
+</div>
+</div>
+<!-- Preferred Deadline Selector -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<span class="font-label-md text-label-md text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-tertiary">schedule</span>
+          Target Turnaround Time
+        </span>
+<div class="grid grid-cols-3 gap-2">
+<label class="deadline-pill p-3 rounded-xl bg-surface-container-low flex flex-col items-center text-center cursor-pointer transition-all">
+<input class="accent-tertiary-container mb-1.5" name="deadline" type="radio" value="urgent"/>
+<span class="font-label-md text-[13px] text-primary">Urgent</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">1 - 3 days</span>
+</label>
+<label class="deadline-pill p-3 rounded-xl bg-surface-container text-primary flex flex-col items-center text-center cursor-pointer transition-all">
+<input checked="" class="accent-tertiary-container mb-1.5" name="deadline" type="radio" value="standard"/>
+<span class="font-label-md text-[13px] text-primary">Standard</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">1 - 2 weeks</span>
+</label>
+<label class="deadline-pill p-3 rounded-xl bg-surface-container-low flex flex-col items-center text-center cursor-pointer transition-all">
+<input class="accent-tertiary-container mb-1.5" name="deadline" type="radio" value="flexible"/>
+<span class="font-label-md text-[13px] text-primary">Flexible</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">1 month+</span>
+</label>
+</div>
+</div>
+<!-- Navigation Step 3 -->
+<div class="grid grid-cols-2 gap-2 mt-1">
+<button class="py-3 px-4 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center gap-1.5" onclick="goToStep(2)" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Back</span>
+</button>
+<button class="py-3 px-4 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center gap-1.5 shadow-md" onclick="goToStep(4)" type="button">
+<span>Client Details</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- ==================== STEP 4: CONTACT & DISPATCH ==================== -->
+<div class="step-panel hidden flex flex-col gap-4" id="step-4">
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-tertiary">contact_mail</span>
+            Your Identification
+          </span>
+<span class="font-label-sm text-label-sm text-tertiary uppercase">Final Step</span>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1" for="contact-name">Full Name *</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg px-3 py-2.5 pl-9 focus:outline-none focus:bg-surface-container" id="contact-name" placeholder="e.g. Logesh Jana" required="" type="text"/>
+<span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant">person</span>
+</div>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1" for="contact-email">Email Address *</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg px-3 py-2.5 pl-9 focus:outline-none focus:bg-surface-container" id="contact-email" placeholder="e.g. client@company.com" required="" type="email"/>
+<span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant">mail</span>
+</div>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1" for="contact-phone">Phone / WhatsApp Number *</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg px-3 py-2.5 pl-9 focus:outline-none focus:bg-surface-container" id="contact-phone" placeholder="+91 81225 99306" required="" type="tel"/>
+<span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-[18px] text-on-surface-variant">call</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1" for="contact-business">Business Name</label>
+<input class="w-full bg-surface-container-low text-on-surface font-body-sm text-body-sm rounded-lg px-3 py-2.5 focus:outline-none focus:bg-surface-container" id="contact-business" placeholder="Optional" type="text"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-1" for="contact-location">City / Region *</label>
+<input class="w-full bg-surface-container-low text-on-surface font-body-sm text-body-sm rounded-lg px-3 py-2.5 focus:outline-none focus:bg-surface-container" id="contact-location" placeholder="e.g. Coimbatore, TN" required="" type="text"/>
+</div>
+</div>
+</div>
+<!-- Trust & Protocol Assurance Banner -->
+<div class="bg-surface-container-high/70 rounded-xl p-3.5 flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px] text-on-tertiary-fixed">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary">Transparent Fulfillment Protocol</span>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5 leading-snug">
+            Generated unique Enquiry ID instantly. Admin notification dispatched to <strong>ljlogeshjana@gmail.com</strong>. We respond within 2-4 hours with a custom quotation and next steps. No hidden charges.
+          </p>
+</div>
+</div>
+<!-- Primary Form Submission CTA -->
+<button class="w-full py-4 px-4 rounded-xl bg-tertiary-container text-on-tertiary font-label-md text-label-md font-bold flex items-center justify-center gap-2 shadow-lg active:scale-[0.98] transition-transform" id="submit-btn" type="submit">
+<span class="material-symbols-outlined text-[20px]">rocket_launch</span>
+<span>Submit Project Enquiry & Request Quote</span>
+</button>
+<button class="py-2.5 text-center font-label-sm text-label-sm text-on-surface-variant hover:text-primary" onclick="goToStep(3)" type="button">
+        Review Previous Selections
+      </button>
+</div>
+</form>
+<!-- Instant Alternative Section: WhatsApp Direct -->
+<section class="px-gutter-mobile mt-6">
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-[#25D366]">forum</span>
+          Prefer Direct Discussion?
+        </span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[10px]">FAST-TRACK</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Skip manual entry and consult with an enterprise solution architect on WhatsApp right away.
+      </p>
+<a class="w-full py-3 px-4 rounded-lg bg-primary text-on-primary font-label-md text-label-md flex items-center justify-center gap-2 active:scale-[0.99] transition-transform" href="https://wa.me/918122599306?text=Hi%20NexusFlow%20AI%20Team%2C%20I%20would%20like%20to%20request%20a%20project%20quote%20and%20discuss%20deliverables." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px] text-tertiary-fixed">chat</span>
+<span>Instant WhatsApp Consultation (+91 81225 99306)</span>
+</a>
+</div>
+</section>
+<!-- Success Modal Confirmation (Hidden by default) -->
+<div class="fixed inset-0 z-50 bg-primary/60 backdrop-blur-sm hidden flex items-center justify-center p-4" id="success-modal">
+<div class="bg-surface-container-lowest rounded-2xl p-6 w-full max-w-sm flex flex-col items-center text-center shadow-2xl">
+<div class="w-16 h-16 rounded-full bg-tertiary-fixed flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-[36px] text-on-tertiary-fixed">task_alt</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px] mb-2 uppercase">Dispatch Confirmed</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Enquiry Submitted!</h3>
+<div class="my-3 p-3 rounded-lg bg-surface-container-low w-full text-center">
+<span class="font-body-sm text-[11px] text-on-surface-variant block">Your Tracking Token</span>
+<span class="font-headline-sm text-primary tracking-wider font-bold" id="generated-token">NF-8921-XQ</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-4">
+        Dispatched to <strong>ljlogeshjana@gmail.com</strong>. Our executive engineering leads will evaluate your specs and share the scope memo within 2-4 hours.
+      </p>
+<div class="flex flex-col w-full gap-2">
+<a class="w-full py-2.5 rounded-lg bg-tertiary-container text-on-tertiary font-label-md text-label-md flex items-center justify-center gap-1.5" href="https://wa.me/918122599306" id="modal-wa-link" target="_blank">
+<span class="material-symbols-outlined text-[18px]">forum</span>
+          Share Token via WhatsApp
+        </a>
+<button class="w-full py-2.5 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md" onclick="closeSuccessModal()" type="button">
+          Dismiss & Browse Marketplace
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Service Metadata Lookup
+  const servicesConfig = {
+    crm: {
+      title: 'Building CRM Systems',
+      desc: 'Tailored client relationship engines, pipeline automation, custom role permissions.',
+      icon: 'hub'
+    },
+    website: {
+      title: 'Website Development',
+      desc: 'High-conversion Next.js applications, headless CMS, and sub-second load times.',
+      icon: 'web'
+    },
+    market_research: {
+      title: 'Market Research & Competitor Insights',
+      desc: 'Algorithmic market scans, TAM/SAM sizing, pricing teardowns and competitor intelligence.',
+      icon: 'query_stats'
+    },
+    biz_analysis: {
+      title: 'Business Analysis & Growth Insights',
+      desc: 'Operational diagnostic reports, unit economics optimization, KPI dashboards.',
+      icon: 'analytics'
+    },
+    ai_ads: {
+      title: 'AI Ad Creation (UGC or Cinematic)',
+      desc: 'High-ROAS automated vertical scripts, avatar generation, and cinematic VFX cuts.',
+      icon: 'movie_filter'
+    },
+    ai_voice: {
+      title: 'AI Voice Agent (Inbound/Outbound)',
+      desc: 'Ultra-low latency conversational telephonic agents trained on proprietary docs.',
+      icon: 'record_voice_over'
+    },
+    portfolio: {
+      title: 'Personal Portfolio Development',
+      desc: 'Minimalist bespoke showcase sites for founders, consultants, and top creators.',
+      icon: 'badge'
+    },
+    graphic_design: {
+      title: 'Canva Posters & Graphic Design',
+      desc: 'High-volume social kits, promotional one-sheets, and conversion banners.',
+      icon: 'palette'
+    }
+  };
+
+  let currentStep = 1;
+  const attachedFiles = [];
+
+  function updateServiceContext(serviceKey) {
+    const config = servicesConfig[serviceKey] || servicesConfig.crm;
+    
+    // Update summary labels
+    const titleEl = document.getElementById('service-badge-title');
+    const descEl = document.getElementById('service-badge-desc');
+    const iconEl = document.getElementById('service-icon');
+    if (titleEl) titleEl.textContent = config.title;
+    if (descEl) descEl.textContent = config.desc;
+    if (iconEl) iconEl.textContent = config.icon;
+
+    // Toggle dynamic form panels
+    const dynamicGroups = document.querySelectorAll('.dynamic-group');
+    dynamicGroups.forEach(el => el.classList.add('hidden'));
+
+    if (serviceKey === 'crm') {
+      document.getElementById('dynamic-crm')?.classList.remove('hidden');
+    } else if (serviceKey === 'ai_ads') {
+      document.getElementById('dynamic-ai_ads')?.classList.remove('hidden');
+    } else if (serviceKey === 'biz_analysis') {
+      document.getElementById('dynamic-biz_analysis')?.classList.remove('hidden');
+    } else if (serviceKey === 'ai_voice') {
+      document.getElementById('dynamic-ai_voice')?.classList.remove('hidden');
+    } else {
+      document.getElementById('dynamic-generic')?.classList.remove('hidden');
+    }
+
+    // Update Visual Selection Cards
+    document.querySelectorAll('.service-chip-card').forEach(card => {
+      const val = card.getAttribute('data-val');
+      if (val === serviceKey) {
+        card.classList.remove('bg-surface-container-low', 'text-on-surface');
+        card.classList.add('bg-primary-container', 'text-on-primary');
+      } else {
+        card.classList.add('bg-surface-container-low', 'text-on-surface');
+        card.classList.remove('bg-primary-container', 'text-on-primary');
+      }
+    });
+  }
+
+  function selectServiceByCard(serviceKey) {
+    const selectEl = document.getElementById('service-select');
+    if (selectEl) {
+      selectEl.value = serviceKey;
+      updateServiceContext(serviceKey);
+    }
+  }
+
+  function goToStep(stepNumber) {
+    if (stepNumber < 1 || stepNumber > 4) return;
+    currentStep = stepNumber;
+
+    // Update Tab Panels
+    for (let i = 1; i <= 4; i++) {
+      const panel = document.getElementById('step-' + i);
+      if (panel) {
+        if (i === stepNumber) {
+          panel.classList.remove('hidden');
+        } else {
+          panel.classList.add('hidden');
+        }
+      }
+    }
+
+    // Update Progress Indicator
+    const progressFill = document.getElementById('progress-bar-fill');
+    const badge = document.getElementById('step-badge');
+    const title = document.getElementById('step-label-title');
+    const counter = document.getElementById('step-indicator-text');
+
+    const titles = [
+      '1. Select Service',
+      '2. Requirements & Files',
+      '3. Budget & Timeline',
+      '4. Contact Details'
+    ];
+
+    if (progressFill) progressFill.style.width = (stepNumber * 25) + '%';
+    if (badge) badge.textContent = stepNumber;
+    if (title) title.textContent = titles[stepNumber - 1];
+    if (counter) counter.textContent = 'Step ' + stepNumber + ' of 4';
+
+    // Update Mini Step Buttons
+    document.querySelectorAll('.step-nav-btn').forEach(btn => {
+      const s = parseInt(btn.getAttribute('data-step') || '1');
+      if (s === stepNumber) {
+        btn.classList.add('bg-primary-container', 'text-on-primary');
+        btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+      } else {
+        btn.classList.remove('bg-primary-container', 'text-on-primary');
+        btn.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+      }
+    });
+
+    window.scrollTo({ top: 110, behavior: 'smooth' });
+  }
+
+  function triggerFileUpload() {
+    document.getElementById('file-input')?.click();
+  }
+
+  function handleFileSelection(e) {
+    const files = e.target.files;
+    if (!files || files.length === 0) return;
+
+    const tray = document.getElementById('file-tray');
+    const list = document.getElementById('file-list');
+    if (!tray || !list) return;
+
+    tray.classList.remove('hidden');
+
+    for (let i = 0; i < files.length; i++) {
+      const file = files[i];
+      attachedFiles.push(file.name);
+
+      const fileItem = document.createElement('div');
+      fileItem.className = 'flex items-center justify-between p-2 rounded-lg bg-surface-container text-on-surface text-body-sm font-body-sm';
+      fileItem.innerHTML = `
+        <div class="flex items-center gap-2 truncate">
+          <span class="material-symbols-outlined text-[16px] text-tertiary">attachment</span>
+          <span class="truncate">${file.name}</span>
+        </div>
+        <span class="text-[11px] font-label-sm text-on-surface-variant">${(file.size / (1024 * 1024)).toFixed(1)} MB</span>
+      `;
+      list.appendChild(fileItem);
+    }
+  }
+
+  function handleFormSubmit() {
+    const name = document.getElementById('contact-name')?.value || 'Valued Client';
+    const randomHex = Math.random().toString(36).substring(2, 6).toUpperCase();
+    const token = 'NF-' + Math.floor(1000 + Math.random() * 9000) + '-' + randomHex;
+
+    const tokenEl = document.getElementById('generated-token');
+    if (tokenEl) tokenEl.textContent = token;
+
+    const modalWa = document.getElementById('modal-wa-link');
+    if (modalWa) {
+      modalWa.href = 'https://wa.me/918122599306?text=' + encodeURIComponent('Hello NexusFlow AI Team, my enquiry ID is ' + token + ' (' + name + '). I would like to review the quotation.');
+    }
+
+    const modal = document.getElementById('success-modal');
+    if (modal) modal.classList.remove('hidden');
+  }
+
+  function closeSuccessModal() {
+    const modal = document.getElementById('success-modal');
+    if (modal) modal.classList.add('hidden');
+    goToStep(1);
+  }
+
+  // Budget pill interactive style toggle
+  document.querySelectorAll('.budget-pill').forEach(pill => {
+    pill.addEventListener('click', () => {
+      document.querySelectorAll('.budget-pill').forEach(p => {
+        p.classList.remove('bg-primary-container', 'text-on-primary');
+        p.classList.add('bg-surface-container-low');
+      });
+      pill.classList.remove('bg-surface-container-low');
+      pill.classList.add('bg-primary-container', 'text-on-primary');
+    });
+  });
+
+  // Deadline pill interactive style toggle
+  document.querySelectorAll('.deadline-pill').forEach(pill => {
+    pill.addEventListener('click', () => {
+      document.querySelectorAll('.deadline-pill').forEach(p => {
+        p.classList.remove('bg-surface-container', 'text-primary');
+        p.classList.add('bg-surface-container-low');
+      });
+      pill.classList.remove('bg-surface-container-low');
+      pill.classList.add('bg-surface-container', 'text-primary');
+    });
+  });
+
+  // Initialize CRM view
+  updateServiceContext('crm');
+</script></main><aside class="fixed bottom-24 right-4 z-40"><a class="flex items-center gap-2 pl-3 pr-4 py-2.5 rounded-full bg-primary-container text-on-primary shadow-[0_12px_28px_rgba(23,36,81,0.28)] hover:bg-primary transition-all active:scale-95" href="https://wa.me/918122599306" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px] text-tertiary-container">forum</span><span class="font-label-md text-label-md text-on-primary">WhatsApp</span></a></aside><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_16px_rgba(23,36,81,0.06)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-20 px-gutter-mobile"><a class="flex flex-col items-center justify-center gap-0.5 min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">grid_view</span><span class="font-label-sm text-label-sm leading-tight">Home</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="services" href="#"><span class="material-symbols-outlined text-[24px]">dataset</span><span class="font-label-sm text-label-sm leading-tight">Services</span></a><div class="relative -top-4"><a aria-current="page" class="flex flex-col items-center justify-center w-14 h-14 rounded-full bg-tertiary-container shadow-[0_0_20px_rgba(213,176,68,0.4)] active:scale-95 transition-transform text-primary font-bold" data-path="enquire" href="#"><span class="material-symbols-outlined text-[28px]">rocket_launch</span><span class="sr-only">Enquire / Get Started</span></a></div><a class="flex flex-col items-center justify-center gap-0.5 min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="client-portal" href="#"><span class="material-symbols-outlined text-[24px]">folder_shared</span><span class="font-label-sm text-label-sm leading-tight">Portal</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[44px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="admin-portal" href="#"><span class="material-symbols-outlined text-[24px]">verified_user</span><span class="font-label-sm text-label-sm leading-tight">Admin</span></a></div></nav></body></html>
